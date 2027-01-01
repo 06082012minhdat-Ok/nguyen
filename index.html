@@ -63,8 +63,8 @@ h1{font:clamp(46px,12vw,86px)/1.1 VT323,monospace;background:linear-gradient(90d
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 // DÁN 2 DÒNG NÀY (Supabase → Project Settings → API)
-const SB_URL = '';
-const SB_KEY = ''; // anon public key, KHÔNG dùng service_role
+const SB_URL = 'https://pqgsbpngualkpldfzgyb.supabase.co';
+const SB_KEY = 'sb_publishable_VjG2x0zuTsZOFUgch_roRw_z2eSHfqP'; // anon public key, KHÔNG dùng service_role
 const TABLE = 'md_sinhnhat_thu_x9', RPC = 'md_sinhnhat_doc_x9';
 const db = SB_URL && window.supabase ? supabase.createClient(SB_URL, SB_KEY, {auth:{storageKey:'md_sinhnhat_x9'}}) : null;
 
